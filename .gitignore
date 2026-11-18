@@ -7,3 +7,4 @@ node_modules/
 *.log
 *.wav
 *.m4a
+vendor/rapier/
